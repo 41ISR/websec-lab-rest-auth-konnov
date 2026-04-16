@@ -1,0 +1,19 @@
+meta:
+  name: UpdateBook
+  type: http
+  seq: 7
+
+put:
+  url: http://localhost:3000/api/books/1
+  body: json
+  auth: bearer
+  bearer: {{token}}
+
+body:
+  {
+    "title": "Обновленное название",
+    "author": "Обновленный автор",
+    "year": 2024,
+    "genre": "Драма",
+    "description": "Обновленное описание"
+  }
