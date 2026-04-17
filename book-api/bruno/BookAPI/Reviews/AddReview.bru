@@ -1,0 +1,16 @@
+meta:
+  name: AddReview
+  type: http
+  seq: 9
+
+post:
+  url: http://localhost:3000/api/books/1/reviews
+  body: json
+  auth: bearer
+  bearer: {{token}}
+
+body:
+  {
+    "rating": 5,
+    "comment": "Отличная книга!"
+  }
